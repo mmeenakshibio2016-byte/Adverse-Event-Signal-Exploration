@@ -2,8 +2,11 @@
 
 Training-only exploration of synthetic adverse-event reports. The analysis is descriptive: a reporting pattern is not proof of causation, and no risk or incidence can be estimated from these records.
 
+**Live project page:** [Adverse Event Signal Exploration](https://mmeenakshibio2016-byte.github.io/Adverse-Event-Signal-Exploration/)
+
 ## Deliverables
 
+- [Live project page](https://mmeenakshibio2016-byte.github.io/Adverse-Event-Signal-Exploration/)
 - [Reproducible notebook](./adverse_event_signal_exploration.ipynb)
 - [Safety-signal exploration report](./safety_signal_exploration_report.md)
 - [Supplied synthetic dataset](./data/adverse_drug_reactions_sample.csv)
